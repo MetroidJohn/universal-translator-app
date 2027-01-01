@@ -1,1 +1,1 @@
-{"versionCode":9,"versionName":"1.8","file":"UniversalTranslator-1.8.apk","sha256":"5b3c908c357d02bc3c190073004a50039636c29a375ce1df02911a28a42aa708","notes":"Keeps both sentences when two languages are spoken back to back, and wastes fewer free checks on noise."}
+{"versionCode":10,"versionName":"1.9","file":"UniversalTranslator-1.9.apk","sha256":"5d4b57a5355b113eca5fb7f5ff0c737e12c70325f445173bed19c9914be510c0","notes":"Marks translations that were checked a second time, and drops more wrong-language entries when you've picked your languages."}
