@@ -1,1 +1,1 @@
-{"versionCode":10,"versionName":"1.9","file":"UniversalTranslator-1.9.apk","sha256":"5d4b57a5355b113eca5fb7f5ff0c737e12c70325f445173bed19c9914be510c0","notes":"Marks translations that were checked a second time, and drops more wrong-language entries when you've picked your languages."}
+{"versionCode":11,"versionName":"1.10","file":"UniversalTranslator-1.10.apk","sha256":"cb7800c45e543a63a712182b705701b3ff88df7b1d5b14204de242588ae37a8c","notes":"Marks sentences that were probably misheard, splits up long entries, and keeps languages apart better."}
