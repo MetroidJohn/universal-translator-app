@@ -1,1 +1,1 @@
-{"versionCode":8,"versionName":"1.7","file":"UniversalTranslator-1.7.apk","sha256":"86cedba3edd5a3f333511fc73997fcd46455934fe2c8c938ba980fdc7ee0bfdc","notes":"Checks each sentence again for a better translation, and gets Punjabi right more often when you pick it under Languages I expect."}
+{"versionCode":9,"versionName":"1.8","file":"UniversalTranslator-1.8.apk","sha256":"5b3c908c357d02bc3c190073004a50039636c29a375ce1df02911a28a42aa708","notes":"Keeps both sentences when two languages are spoken back to back, and wastes fewer free checks on noise."}
