@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "file": "NoGoogleTrial-0.5.apk",
-  "sha256": "a3bbb4d742166a07a1de0ce6b5b3dbbec9fef9517a7d32e478851e677466a7f1",
-  "notes": "Later updates download in your browser, to avoid the harmful app warning."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "file": "NoGoogleTrial-0.6.apk",
+  "sha256": "43819eaec420767afab9f82a495337858629fd6829d494b111c0278ec4a50603",
+  "notes": "Listens from the first second, keeps echoey voices, splits fewer sentences. The Google tick works right away and says why when there is no answer."
 }
