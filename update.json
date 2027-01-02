@@ -1,1 +1,7 @@
-{"versionCode":15,"versionName":"1.14","file":"UniversalTranslator-1.14.apk","sha256":"eebf8dca429722955f6beeaf04df4c2be671a5b4ee15ab5e64eeefee96fc5664","notes":"Follows people who talk without pausing better."}
+{
+  "versionCode": 16,
+  "versionName": "1.15",
+  "file": "UniversalTranslator-1.15.apk",
+  "sha256": "bed2f329c07347c5cba440528aba3eaf08e34aac89d4ae72dd14c0ffadcc6d4e",
+  "notes": "New: Scan. Tap Scan at the top and point the camera at foreign writing. It turns into English on the screen by itself. Touch the picture to see the original."
+}
