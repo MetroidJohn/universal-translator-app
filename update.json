@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "file": "UniversalTranslator-1.17.apk",
-  "sha256": "7051426cda99b2048909d3f01a7bace5cbbfe022c4412c6f870c4a861b7b595c",
-  "notes": "Scan reads Arabic and Punjabi better, guards against warnings coming out as their opposite, leaves English alone and keeps separate lines apart. Scan downloads 36 MB once."
+  "versionCode": 19,
+  "versionName": "1.18",
+  "file": "UniversalTranslator-1.18.apk",
+  "sha256": "54713c8ae440708b64557d0385559dcb714c66550a9fe631a7ae56981464047a",
+  "notes": "Scan reads and places English much better. New: Reply on a log entry suggests answers in the other person's language, and a noise filter in Settings. Scan downloads a new reading pack once (about 120 MB)."
 }
