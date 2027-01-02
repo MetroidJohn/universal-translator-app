@@ -1,1 +1,1 @@
-{"versionCode":11,"versionName":"1.10","file":"UniversalTranslator-1.10.apk","sha256":"cb7800c45e543a63a712182b705701b3ff88df7b1d5b14204de242588ae37a8c","notes":"Marks sentences that were probably misheard, splits up long entries, and keeps languages apart better."}
+{"versionCode":12,"versionName":"1.11","file":"UniversalTranslator-1.11.apk","sha256":"04bf5aa690b511232478a994efba7953c8ab3cf77493c2747191e64dff139854","notes":"Test recordings now hold each sentence on its own, with the background noise turned down, next to its translation."}
