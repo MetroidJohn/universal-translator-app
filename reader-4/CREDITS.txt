@@ -1,0 +1,11 @@
+What the "reader" download is made of. All of it may be used and passed on for free; these credits have to go along with it.
+
+det.onnx, rec.onnx, chars.txt   PP-OCRv6, PaddleOCR, Copyright (c) PaddlePaddle Authors. Apache License 2.0. huggingface.co/PaddlePaddle
+ar.onnx, ar.txt                 PP-OCRv5 Arabic, PaddleOCR, Copyright (c) PaddlePaddle Authors. Apache License 2.0. huggingface.co/PaddlePaddle/arabic_PP-OCRv5_mobile_rec
+ar80, bn80, hi80, la80          PG-OCR v1 Arabic, Bengali, Devanagari and Latin, Copyright 2026 loay. Apache License 2.0. huggingface.co/loay/pg-ocr-arabic-v1 (and -bengali-, -devanagari-, -latin-)
+in48                            Indic Tiny OCR (beta) by sulabhkatiyar, fine-tuned from PP-OCRv5 of PaddleOCR, Copyright (c) PaddlePaddle Authors. Apache License 2.0. huggingface.co/sulabhkatiyar/indic-tiny-ocr
+words.bin                       Word lists from wordfreq 3 by Robyn Speer (doi.org/10.5281/zenodo.7199437; data from Wikipedia, OpenSubtitles, SUBTLEX, Google Books Ngrams, books.google.com/ngrams, and others)
+                                and the Punjabi Wikipedia (wikimedia/wikipedia, 20231101.pa). Creative Commons Attribution-ShareAlike 4.0, and so is words.bin itself.
+
+Changes: the models were only given an output with the likeliest letters, and some numbers are stored in half the space. The word lists were turned into numbers.
+Apache License 2.0: www.apache.org/licenses/LICENSE-2.0      CC BY-SA 4.0: creativecommons.org/licenses/by-sa/4.0
