@@ -2,7 +2,8 @@
 
 The app fetches these files once, when a language is picked for Scan. Everything then runs on the phone.
 
-- Reading: [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) PP-OCRv6 models (Apache 2.0), converted by [RapidOCR](https://github.com/RapidAI/RapidOCR) (Apache 2.0), and [Tesseract](https://github.com/tesseract-ocr/tessdata_fast) language files (Apache 2.0).
+- Reading: [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) PP-OCRv6 models (Apache 2.0), converted by [RapidOCR](https://github.com/RapidAI/RapidOCR) (Apache 2.0), and [Tesseract](https://github.com/tesseract-ocr/tessdata_fast) language files (Apache 2.0). Version 2 adds PaddleOCR's PP-OCRv5 readers for Arabic and Hindi (Apache 2.0) and Tesseract's [larger files](https://github.com/tesseract-ocr/tessdata_best) for Punjabi and Bengali (Apache 2.0).
+- Telling languages apart (inside the app): letter counts made from the word lists of [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The counts are shared under the same license.
 - French, Japanese, Chinese, Hindi, Bengali, Vietnamese and Arabic to English: [Mozilla's translation models](https://github.com/mozilla/firefox-translations-models) (MPL 2.0), converted to ONNX with the weights unchanged.
 - Punjabi to English: [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2) distilled 200M by AI4Bharat (MIT, notice below), converted to ONNX and stored in 8 bits.
 
